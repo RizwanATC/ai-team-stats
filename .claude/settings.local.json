@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(awk -F\"'\" '{print $2}')",
+      "Bash(awk -F: '{if \\($1==0 && $2<60\\) print}')",
+      "Bash(vercel --version)",
+      "Bash(vercel whoami *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(vercel --yes)",
+      "Bash(vercel --prod)",
+      "Bash(git rm *)",
+      "Bash(cat .env.local)",
+      "Bash(vercel project *)",
+      "Bash(curl -s 'https://api.vercel.com/v2/teams?limit=5' -H 'Authorization: Bearer vca_4NT5k3rzpQ4odSKLymkUA8iTj2GkR5uFkOmchWucoAS9HACpij1vBav2')",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(t['id'], t['slug']\\) for t in d.get\\('teams',[]\\)]\")",
+      "Bash(curl -s 'https://api.vercel.com/v9/projects/ai-team-stats?teamId=team_blQFHLMxOqt5ttwHnc00gr0B' -H 'Authorization: Bearer vca_4NT5k3rzpQ4odSKLymkUA8iTj2GkR5uFkOmchWucoAS9HACpij1vBav2')",
+      "Bash(curl *)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\)['deployments'][0]; print\\(d['uid'], d['url'], d['state']\\)\")",
+      "Bash(node -e \"const d=require\\('fs'\\).readFileSync\\('/dev/stdin','utf8'\\); const j=JSON.parse\\(d\\); const dep=j.deployments[0]; console.log\\(dep.uid, dep.url, dep.state\\)\")",
+      "Bash(curl -s 'https://api.vercel.com/v6/deployments?projectId=prj_oPnsuYXobuh8jorclqMr5OMExx84&teamId=team_blQFHLMxOqt5ttwHnc00gr0B&limit=1' -H 'Authorization: Bearer vca_4NT5k3rzpQ4odSKLymkUA8iTj2GkR5uFkOmchWucoAS9HACpij1vBav2')",
+      "Bash(node -e \"const d=JSON.parse\\(require\\('fs'\\).readFileSync\\('/tmp/dep.json','utf8'\\)\\); const dep=d.deployments[0]; console.log\\(dep.uid, dep.url, dep.state\\)\")",
+      "Bash(node -e \"process.stdin.resume\\(\\); let d=''; process.stdin.on\\('data',c=>d+=c\\); process.stdin.on\\('end',\\(\\)=>{ const j=JSON.parse\\(d\\); console.log\\('created:', j.created?.length, 'failed:', j.failed?.length\\) }\\)\")",
+      "Bash(gh auth *)",
+      "Bash(gh repo *)",
+      "Bash(node -e \"process.stdin.resume\\(\\); let d=''; process.stdin.on\\('data',c=>d+=c\\); process.stdin.on\\('end',\\(\\)=>{ const j=JSON.parse\\(d\\); console.log\\(j.html_url||j.message\\) }\\)\")"
+    ]
+  }
+}
